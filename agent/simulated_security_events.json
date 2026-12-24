@@ -1,0 +1,103 @@
+{
+    "labId": "COMPUTER-LAB-1",
+    "simulated": true,
+    "totalEvents": 5,
+    "generatedAt": "2026-12-24T17:10:44.227043+00:00",
+    "events": [
+        {
+            "source": "network",
+            "eventType": "port_scan",
+            "severity": "high",
+            "title": "Simulated Port Scan Pattern",
+            "description": "A simulated device generated connection attempts across multiple test ports.",
+            "sourceIp": "192.0.2.15",
+            "destinationIp": "192.0.2.1",
+            "detectionDetails": {
+                "category": "Network Reconnaissance",
+                "detectionMethod": "Synthetic traffic pattern",
+                "riskScore": 80
+            },
+            "eventId": "b0a683cf-3ca1-4b7b-a690-67521b9363b1",
+            "labId": "COMPUTER-LAB-1",
+            "deviceId": "LAB-PC-007",
+            "hostname": "LAB-PC-007",
+            "simulated": true,
+            "detectedAt": "2026-12-24T17:10:44.226984+00:00"
+        },
+        {
+            "source": "network",
+            "eventType": "bandwidth_anomaly",
+            "severity": "medium",
+            "title": "Unusual Bandwidth Activity",
+            "description": "A simulated workstation generated an unusual network traffic spike.",
+            "detectionDetails": {
+                "traffic": "450 MB",
+                "normalTraffic": "80 MB",
+                "detectionMethod": "Simulated traffic analysis",
+                "riskScore": 60
+            },
+            "eventId": "22cc77d5-fbf2-4d3e-96f2-45d7a06e084f",
+            "labId": "COMPUTER-LAB-1",
+            "deviceId": "LAB-PC-005",
+            "hostname": "LAB-PC-005",
+            "simulated": true,
+            "detectedAt": "2026-12-24T17:10:44.227013+00:00"
+        },
+        {
+            "source": "network",
+            "eventType": "phishing_attempt",
+            "severity": "high",
+            "title": "Simulated Phishing Website Attempt",
+            "description": "A simulated workstation attempted to access a known test phishing domain.",
+            "domain": "phishing-test.example",
+            "detectionDetails": {
+                "category": "Phishing",
+                "detectionMethod": "Simulated DNS monitoring",
+                "riskScore": 85
+            },
+            "eventId": "93eaf97a-92a4-429a-916c-907d0138fe0a",
+            "labId": "COMPUTER-LAB-1",
+            "deviceId": "LAB-PC-044",
+            "hostname": "LAB-PC-044",
+            "simulated": true,
+            "detectedAt": "2026-12-24T17:10:44.227025+00:00"
+        },
+        {
+            "source": "endpoint",
+            "eventType": "failed_login",
+            "severity": "medium",
+            "title": "Repeated Failed Login Attempts",
+            "description": "A simulated workstation recorded multiple unsuccessful login attempts.",
+            "detectionDetails": {
+                "failedAttempts": 8,
+                "timeWindow": "2 minutes",
+                "detectionMethod": "Simulated Windows Event Log",
+                "riskScore": 65
+            },
+            "eventId": "6c62dd78-42b6-4300-83b9-124ba657420d",
+            "labId": "COMPUTER-LAB-1",
+            "deviceId": "LAB-PC-062",
+            "hostname": "LAB-PC-062",
+            "simulated": true,
+            "detectedAt": "2026-12-24T17:10:44.227032+00:00"
+        },
+        {
+            "source": "endpoint",
+            "eventType": "malware_detected",
+            "severity": "critical",
+            "title": "Simulated Malware Detection",
+            "description": "A synthetic endpoint security event represents a malware detection alert.",
+            "detectionDetails": {
+                "threatName": "Test.Malware.Simulation",
+                "detectionMethod": "Synthetic antivirus alert",
+                "riskScore": 95
+            },
+            "eventId": "7de0873d-6f0b-4430-bb9e-ee5ee946a6c7",
+            "labId": "COMPUTER-LAB-1",
+            "deviceId": "LAB-PC-018",
+            "hostname": "LAB-PC-018",
+            "simulated": true,
+            "detectedAt": "2026-12-24T17:10:44.227039+00:00"
+        }
+    ]
+}

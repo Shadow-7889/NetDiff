@@ -1,0 +1,809 @@
+{
+    "lab_name": "COMPUTER-LAB-1",
+    "total_devices": 80,
+    "online_devices": 67,
+    "offline_devices": 13,
+    "generated_at": "2026-12-21T01:13:55.809600+00:00",
+    "devices": [
+        {
+            "device_id": "LAB-PC-001",
+            "hostname": "LAB-PC-001",
+            "ip_address": "192.0.2.1",
+            "mac_address": "02:00:00:00:00:01",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-002",
+            "hostname": "LAB-PC-002",
+            "ip_address": "192.0.2.2",
+            "mac_address": "02:00:00:00:00:02",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-003",
+            "hostname": "LAB-PC-003",
+            "ip_address": "192.0.2.3",
+            "mac_address": "02:00:00:00:00:03",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-004",
+            "hostname": "LAB-PC-004",
+            "ip_address": "192.0.2.4",
+            "mac_address": "02:00:00:00:00:04",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-005",
+            "hostname": "LAB-PC-005",
+            "ip_address": "192.0.2.5",
+            "mac_address": "02:00:00:00:00:05",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-006",
+            "hostname": "LAB-PC-006",
+            "ip_address": "192.0.2.6",
+            "mac_address": "02:00:00:00:00:06",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-007",
+            "hostname": "LAB-PC-007",
+            "ip_address": "192.0.2.7",
+            "mac_address": "02:00:00:00:00:07",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-008",
+            "hostname": "LAB-PC-008",
+            "ip_address": "192.0.2.8",
+            "mac_address": "02:00:00:00:00:08",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-009",
+            "hostname": "LAB-PC-009",
+            "ip_address": "192.0.2.9",
+            "mac_address": "02:00:00:00:00:09",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-010",
+            "hostname": "LAB-PC-010",
+            "ip_address": "192.0.2.10",
+            "mac_address": "02:00:00:00:00:0A",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-011",
+            "hostname": "LAB-PC-011",
+            "ip_address": "192.0.2.11",
+            "mac_address": "02:00:00:00:00:0B",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-012",
+            "hostname": "LAB-PC-012",
+            "ip_address": "192.0.2.12",
+            "mac_address": "02:00:00:00:00:0C",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-013",
+            "hostname": "LAB-PC-013",
+            "ip_address": "192.0.2.13",
+            "mac_address": "02:00:00:00:00:0D",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-014",
+            "hostname": "LAB-PC-014",
+            "ip_address": "192.0.2.14",
+            "mac_address": "02:00:00:00:00:0E",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-015",
+            "hostname": "LAB-PC-015",
+            "ip_address": "192.0.2.15",
+            "mac_address": "02:00:00:00:00:0F",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-016",
+            "hostname": "LAB-PC-016",
+            "ip_address": "192.0.2.16",
+            "mac_address": "02:00:00:00:00:10",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-017",
+            "hostname": "LAB-PC-017",
+            "ip_address": "192.0.2.17",
+            "mac_address": "02:00:00:00:00:11",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-018",
+            "hostname": "LAB-PC-018",
+            "ip_address": "192.0.2.18",
+            "mac_address": "02:00:00:00:00:12",
+            "operating_system": "Windows 10",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-019",
+            "hostname": "LAB-PC-019",
+            "ip_address": "192.0.2.19",
+            "mac_address": "02:00:00:00:00:13",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-020",
+            "hostname": "LAB-PC-020",
+            "ip_address": "192.0.2.20",
+            "mac_address": "02:00:00:00:00:14",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-021",
+            "hostname": "LAB-PC-021",
+            "ip_address": "192.0.2.21",
+            "mac_address": "02:00:00:00:00:15",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-022",
+            "hostname": "LAB-PC-022",
+            "ip_address": "192.0.2.22",
+            "mac_address": "02:00:00:00:00:16",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-023",
+            "hostname": "LAB-PC-023",
+            "ip_address": "192.0.2.23",
+            "mac_address": "02:00:00:00:00:17",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-024",
+            "hostname": "LAB-PC-024",
+            "ip_address": "192.0.2.24",
+            "mac_address": "02:00:00:00:00:18",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-025",
+            "hostname": "LAB-PC-025",
+            "ip_address": "192.0.2.25",
+            "mac_address": "02:00:00:00:00:19",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-026",
+            "hostname": "LAB-PC-026",
+            "ip_address": "192.0.2.26",
+            "mac_address": "02:00:00:00:00:1A",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-027",
+            "hostname": "LAB-PC-027",
+            "ip_address": "192.0.2.27",
+            "mac_address": "02:00:00:00:00:1B",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-028",
+            "hostname": "LAB-PC-028",
+            "ip_address": "192.0.2.28",
+            "mac_address": "02:00:00:00:00:1C",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-029",
+            "hostname": "LAB-PC-029",
+            "ip_address": "192.0.2.29",
+            "mac_address": "02:00:00:00:00:1D",
+            "operating_system": "Windows 10",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-030",
+            "hostname": "LAB-PC-030",
+            "ip_address": "192.0.2.30",
+            "mac_address": "02:00:00:00:00:1E",
+            "operating_system": "Windows 10",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-031",
+            "hostname": "LAB-PC-031",
+            "ip_address": "192.0.2.31",
+            "mac_address": "02:00:00:00:00:1F",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-032",
+            "hostname": "LAB-PC-032",
+            "ip_address": "192.0.2.32",
+            "mac_address": "02:00:00:00:00:20",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-033",
+            "hostname": "LAB-PC-033",
+            "ip_address": "192.0.2.33",
+            "mac_address": "02:00:00:00:00:21",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-034",
+            "hostname": "LAB-PC-034",
+            "ip_address": "192.0.2.34",
+            "mac_address": "02:00:00:00:00:22",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-035",
+            "hostname": "LAB-PC-035",
+            "ip_address": "192.0.2.35",
+            "mac_address": "02:00:00:00:00:23",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-036",
+            "hostname": "LAB-PC-036",
+            "ip_address": "192.0.2.36",
+            "mac_address": "02:00:00:00:00:24",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-037",
+            "hostname": "LAB-PC-037",
+            "ip_address": "192.0.2.37",
+            "mac_address": "02:00:00:00:00:25",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-038",
+            "hostname": "LAB-PC-038",
+            "ip_address": "192.0.2.38",
+            "mac_address": "02:00:00:00:00:26",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-039",
+            "hostname": "LAB-PC-039",
+            "ip_address": "192.0.2.39",
+            "mac_address": "02:00:00:00:00:27",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-040",
+            "hostname": "LAB-PC-040",
+            "ip_address": "192.0.2.40",
+            "mac_address": "02:00:00:00:00:28",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-041",
+            "hostname": "LAB-PC-041",
+            "ip_address": "192.0.2.41",
+            "mac_address": "02:00:00:00:00:29",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-042",
+            "hostname": "LAB-PC-042",
+            "ip_address": "192.0.2.42",
+            "mac_address": "02:00:00:00:00:2A",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-043",
+            "hostname": "LAB-PC-043",
+            "ip_address": "192.0.2.43",
+            "mac_address": "02:00:00:00:00:2B",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-044",
+            "hostname": "LAB-PC-044",
+            "ip_address": "192.0.2.44",
+            "mac_address": "02:00:00:00:00:2C",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-045",
+            "hostname": "LAB-PC-045",
+            "ip_address": "192.0.2.45",
+            "mac_address": "02:00:00:00:00:2D",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-046",
+            "hostname": "LAB-PC-046",
+            "ip_address": "192.0.2.46",
+            "mac_address": "02:00:00:00:00:2E",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-047",
+            "hostname": "LAB-PC-047",
+            "ip_address": "192.0.2.47",
+            "mac_address": "02:00:00:00:00:2F",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-048",
+            "hostname": "LAB-PC-048",
+            "ip_address": "192.0.2.48",
+            "mac_address": "02:00:00:00:00:30",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-049",
+            "hostname": "LAB-PC-049",
+            "ip_address": "192.0.2.49",
+            "mac_address": "02:00:00:00:00:31",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-050",
+            "hostname": "LAB-PC-050",
+            "ip_address": "192.0.2.50",
+            "mac_address": "02:00:00:00:00:32",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-051",
+            "hostname": "LAB-PC-051",
+            "ip_address": "192.0.2.51",
+            "mac_address": "02:00:00:00:00:33",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-052",
+            "hostname": "LAB-PC-052",
+            "ip_address": "192.0.2.52",
+            "mac_address": "02:00:00:00:00:34",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-053",
+            "hostname": "LAB-PC-053",
+            "ip_address": "192.0.2.53",
+            "mac_address": "02:00:00:00:00:35",
+            "operating_system": "Windows 10",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-054",
+            "hostname": "LAB-PC-054",
+            "ip_address": "192.0.2.54",
+            "mac_address": "02:00:00:00:00:36",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-055",
+            "hostname": "LAB-PC-055",
+            "ip_address": "192.0.2.55",
+            "mac_address": "02:00:00:00:00:37",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-056",
+            "hostname": "LAB-PC-056",
+            "ip_address": "192.0.2.56",
+            "mac_address": "02:00:00:00:00:38",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-057",
+            "hostname": "LAB-PC-057",
+            "ip_address": "192.0.2.57",
+            "mac_address": "02:00:00:00:00:39",
+            "operating_system": "Windows 10",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-058",
+            "hostname": "LAB-PC-058",
+            "ip_address": "192.0.2.58",
+            "mac_address": "02:00:00:00:00:3A",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-059",
+            "hostname": "LAB-PC-059",
+            "ip_address": "192.0.2.59",
+            "mac_address": "02:00:00:00:00:3B",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-060",
+            "hostname": "LAB-PC-060",
+            "ip_address": "192.0.2.60",
+            "mac_address": "02:00:00:00:00:3C",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-061",
+            "hostname": "LAB-PC-061",
+            "ip_address": "192.0.2.61",
+            "mac_address": "02:00:00:00:00:3D",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-062",
+            "hostname": "LAB-PC-062",
+            "ip_address": "192.0.2.62",
+            "mac_address": "02:00:00:00:00:3E",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-063",
+            "hostname": "LAB-PC-063",
+            "ip_address": "192.0.2.63",
+            "mac_address": "02:00:00:00:00:3F",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-064",
+            "hostname": "LAB-PC-064",
+            "ip_address": "192.0.2.64",
+            "mac_address": "02:00:00:00:00:40",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-065",
+            "hostname": "LAB-PC-065",
+            "ip_address": "192.0.2.65",
+            "mac_address": "02:00:00:00:00:41",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-066",
+            "hostname": "LAB-PC-066",
+            "ip_address": "192.0.2.66",
+            "mac_address": "02:00:00:00:00:42",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-067",
+            "hostname": "LAB-PC-067",
+            "ip_address": "192.0.2.67",
+            "mac_address": "02:00:00:00:00:43",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-068",
+            "hostname": "LAB-PC-068",
+            "ip_address": "192.0.2.68",
+            "mac_address": "02:00:00:00:00:44",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-069",
+            "hostname": "LAB-PC-069",
+            "ip_address": "192.0.2.69",
+            "mac_address": "02:00:00:00:00:45",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-070",
+            "hostname": "LAB-PC-070",
+            "ip_address": "192.0.2.70",
+            "mac_address": "02:00:00:00:00:46",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-071",
+            "hostname": "LAB-PC-071",
+            "ip_address": "192.0.2.71",
+            "mac_address": "02:00:00:00:00:47",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-072",
+            "hostname": "LAB-PC-072",
+            "ip_address": "192.0.2.72",
+            "mac_address": "02:00:00:00:00:48",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-073",
+            "hostname": "LAB-PC-073",
+            "ip_address": "192.0.2.73",
+            "mac_address": "02:00:00:00:00:49",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-074",
+            "hostname": "LAB-PC-074",
+            "ip_address": "192.0.2.74",
+            "mac_address": "02:00:00:00:00:4A",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-075",
+            "hostname": "LAB-PC-075",
+            "ip_address": "192.0.2.75",
+            "mac_address": "02:00:00:00:00:4B",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-076",
+            "hostname": "LAB-PC-076",
+            "ip_address": "192.0.2.76",
+            "mac_address": "02:00:00:00:00:4C",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-077",
+            "hostname": "LAB-PC-077",
+            "ip_address": "192.0.2.77",
+            "mac_address": "02:00:00:00:00:4D",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-078",
+            "hostname": "LAB-PC-078",
+            "ip_address": "192.0.2.78",
+            "mac_address": "02:00:00:00:00:4E",
+            "operating_system": "Windows 10",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-079",
+            "hostname": "LAB-PC-079",
+            "ip_address": "192.0.2.79",
+            "mac_address": "02:00:00:00:00:4F",
+            "operating_system": "Windows 11",
+            "status": "offline",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        },
+        {
+            "device_id": "LAB-PC-080",
+            "hostname": "LAB-PC-080",
+            "ip_address": "192.0.2.80",
+            "mac_address": "02:00:00:00:00:50",
+            "operating_system": "Windows 11",
+            "status": "online",
+            "lab": "COMPUTER-LAB-1",
+            "simulated": true
+        }
+    ]
+}

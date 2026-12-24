@@ -2,6 +2,7 @@
 import Sidebar from "./Sidebar";
 import Topbar from "./Topbar";
 import LogoutButton from "./LogoutButton";
+import GlobalSecurityAlerts from "./GlobalSecurityAlerts";
 
 interface AppLayoutProps {
   children: React.ReactNode;
@@ -33,6 +34,9 @@ export default function AppLayout({
           {children}
         </div>
       </section>
+
+      {/* Global security notifications across AppLayout pages */}
+      <GlobalSecurityAlerts />
     </main>
   );
 }

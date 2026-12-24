@@ -21,6 +21,12 @@ export async function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
+  // Allow only the dedicated simulator ingestion endpoint
+  // to perform its own Bearer-token authentication.
+  if (pathname === "/api/simulator/events") {
+    return NextResponse.next();
+  }
+
   // Reject unauthenticated API requests.
   if (pathname.startsWith("/api/") && !session) {
     return NextResponse.json(
